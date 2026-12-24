@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 77318,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8aebd71845b58731690946d40549363dc3c1a00bb49d9b5a7c826d39cfee7279",
+      "sha256": "8aebd71845b58731690946d40549363dc3c1a00bb49d9b5a7c826d39cfee7279"
+    },
+    "source": {
+      "bytes": 8885,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7c936e6daeb3135f66437fceb6364c52b3ee0108395a1474440f5bc4b8a4f5dd",
+      "sha256": "7c936e6daeb3135f66437fceb6364c52b3ee0108395a1474440f5bc4b8a4f5dd"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The two numerical cases of Hossain's Table SV (arXiv:2612.00315v1, p. 22) have exact quantum values 1 + 3√3 for two squares and 4√5 − 5 for the five-vertex fan. Two even polygons meeting at one vertex have value 1 + N cos(π/N), where N counts their unshared vertices, even with noncrossing diagonals in either polygon. Moment level two suffices for the unchorded pair and level three for the fan.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "4bef8cb43487602be217e4f94a047b668e3ca117",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 77318,
+      "sha256": "8aebd71845b58731690946d40549363dc3c1a00bb49d9b5a7c826d39cfee7279",
+      "url": "/api/v1/collected-papers/hossain-2026-two-squares-quantum-value/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T05:38:47.641596942Z",
+    "record": "hossain-2026-two-squares-quantum-value",
+    "repository_name": "10.5281-zenodo.25589763-exact-quantum-values-for-hossain-s-two-squares-and-five-vertex-fan",
+    "source": {
+      "bytes": 8885,
+      "sha256": "7c936e6daeb3135f66437fceb6364c52b3ee0108395a1474440f5bc4b8a4f5dd",
+      "url": "/api/v1/collected-papers/hossain-2026-two-squares-quantum-value/files/source?version=3"
+    },
+    "title": "Exact quantum values for Hossain's two squares and five-vertex fan",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T05:38:47.641596942Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "hossain-2026-two-squares-quantum-value"
+  }
+}

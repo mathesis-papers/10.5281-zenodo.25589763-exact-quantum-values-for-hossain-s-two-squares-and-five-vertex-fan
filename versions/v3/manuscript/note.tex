@@ -1,0 +1,317 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Exact quantum values for Hossain's two squares and five-vertex fan},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Quantum contextuality; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Exact quantum values for Hossain's\\two squares and five-vertex fan}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We settle two cases of Hossain's open problem
+(arXiv:2612.00315v1, \S S6, Remark S26, p.~16, and Table SV, p.~22)
+by joining two path bounds for the squares and reducing the fan to a pentagon.
+The maxima are $1+3\sqrt3$ and $4\sqrt5-5$, respectively.
+Two even polygons sharing one vertex have value $1+N\cos(\pi/N)$,
+where $N$ counts their unshared vertices, even with noncrossing chords
+in either polygon. For the two cycles without chords, moment level two
+is exact. For the fan, level three is exact.
+\end{abstract}
+
+\section{Two numerical entries in Table SV}
+
+Hossain writes that ``The exact value of $\Omega_{\rm Q}$ on outerplanar
+arrangements without a Hamiltonian cycle of even length is open''
+\cite[Remark S26, p.~16]{h}. In particular, ``Let $H_8$ consist of two
+4-cycles sharing one vertex ($n=7$)'' \cite[Proposition S11(c), p.~11]{h}.
+Is the lower bound $1+3\sqrt3$ sharp? We prove that it is, and that
+the two extra chords in the five-vertex fan leave the pentagon value
+unchanged. These are the two numerical cases in \cite[Table SV, p.~22]{h}.
+The folded chain for $H_8$ answers one instance of Hossain's wider
+question \cite[Discussion, p.~6]{h}, ``Is $\Omega_{\rm Q}(H)$ always
+reached by chained-Bell observables along a closed walk in $H$?''
+
+As in \cite[pp.~2, 4--5]{h}, put a bounded self-adjoint involution on
+each edge of a graph $H$. Incident edges must commute. Write $S_v$
+for the product of the operators incident to vertex $v$. For signs
+$\epsilon_v=\pm1$ of product $-1$ (an odd signing) and a normalized positive linear
+functional $\omega$ on the bounded operators of a complex Hilbert space,
+the score is $\sum_v\epsilon_v\omega(S_v)$. Its supremum over spaces,
+realizations, states and signs is $\Omega_{\rm Q}(H)$. On a connected
+graph, all allowed signings give the same set of scores. Negating the
+operators along a simple path flips just the two terminal products,
+so we can pair up and correct all sign differences.
+
+\begin{theorem}\label{pair}
+Join polygons of even orders $m+1,n+1\ge4$ at exactly one vertex $o$.
+Allow any set of noncrossing diagonals in each polygon. For $N=m+n$,
+the maximum signed context sum for every signing of product $-1$ is
+\[
+  1+N\cos(\pi/N).
+\]
+Two qubits suffice. Two squares meeting at one vertex have value $1+3\sqrt3$.
+\end{theorem}
+
+\begin{theorem}\label{fan}
+For a pentagon with either or both diagonals from one vertex, the maximum
+signed context sum for each signing of product $-1$ is $4\sqrt5-5$.
+A three-dimensional realization suffices.
+\end{theorem}
+
+\section{Two paths with a common slope}
+
+In a chained Bell inequality the two parties' observables alternate
+\cite{bc} \cite[Theorem 2, p.~6]{w}. Here even the four boundary edges at $o$
+may all carry distinct operators. To control their joint product we
+retain an endpoint term in each path estimate.
+
+\begin{lemma}\label{path}
+Let $k\ge2$, $0<\theta<\pi/k$, $c=\cos\theta$ and
+$\lambda_k=\sin\theta/\sin(k\theta)$. For real unit vectors $x_0,\ldots,x_k$,
+\[
+ \sum_{j=1}^k (x_{j-1},x_j)
+ \le kc+\lambda_k\big((x_0,x_k)-\cos(k\theta)\big).
+\]
+Equality holds precisely when each $x_j$ equals
+$h_j=(\sin((k-j)\theta)x_0+\sin(j\theta)x_k)/\sin(k\theta)$.
+\end{lemma}
+
+\begin{proof}
+Set $u_j=x_j-h_j$. For a vector sequence $z$ put
+\[
+ F(z)=c\left(\tfrac12\|z_0\|^2+\sum_{j=1}^{k-1}\|z_j\|^2+
+             \tfrac12\|z_k\|^2\right)-\sum_{j=1}^k(z_{j-1},z_j).
+\]
+Since $u_0=u_k=0$ and $2ch_j=h_{j-1}+h_{j+1}$ in the interior,
+the mixed terms vanish. Collecting the boundary terms gives
+\[
+ 2F(h)=(x_0,cx_0-h_1)+(x_k,cx_k-h_{k-1})
+ =2\lambda_k\big(\cos(k\theta)-(x_0,x_k)\big).
+\]
+The interior matrix of $F(u)$ has diagonal $c$ and adjacent diagonals
+$-1/2$. The sine addition formula gives eigenvectors
+$(\sin(jr\pi/k))_{j=1}^{k-1}$ with distinct positive eigenvalues
+$c-\cos(r\pi/k)$ for $1\le r<k$. Applying this in each coordinate
+of the span gives $F(u)\ge0$, with equality exactly at zero.
+Now use $F(x)=F(h)+F(u)$.
+\end{proof}
+
+For the paths below, subtracting $\lambda_k(x_0,x_k)$ closes a
+weighted frustrated cycle as in Eriksson \cite[Theorem 1.2(a), p.~4]{e}.
+For $k=3$ and $\theta=\pi/6$ the same bound follows from
+the support function of Tsirelson \cite{ts} in the form given by
+Le et al.\ \cite[Theorems 1(f) and 2, p.~7]{l}. Take
+$(a_1,a_2)=(x_0,x_2)$ and $(b_1,b_2)=(x_1,x_3)$. Then
+$f=(f_{11},f_{12},f_{21},f_{22})=(1,-1/2,1,1)$ gives $3\sqrt3/2$.
+
+\begin{proof}[Proof of Theorem~\ref{pair}]
+Put the sole minus sign at $o$. On one polygon write $S_1,\ldots,S_k$
+for its peripheral products in boundary order, starting just after $o$,
+and $A$ for its contribution at $o$. Since the diagonals do not cross,
+the boundary order $o,v_1,\ldots,v_k$ is a one-page book embedding.
+Hossain's identity \cite[Theorem~1, Eq.~(3), p.~2; Theorem~S4, p.~9]{h}
+gives $AS_1\cdots S_k=I$. As $A^2=I$, we have $S_1\cdots S_k=A$.
+
+Use the real inner product $(U,V)=\operatorname{Re}\omega(U^*V)$
+modulo zero seminorm, which is well defined by Cauchy--Schwarz.
+Take $x_0=I$ and $x_j=S_1\cdots S_j$. These are unit vectors since the
+products are unitary, and $(x_{j-1},x_j)=\omega(S_j)$.
+Let $B$ denote the analogous central product on the other polygon.
+For $\theta=\pi/N$, $m\theta+n\theta=\pi$, so
+$\lambda_m=\lambda_n=\lambda<1$ (both angles lie strictly between
+$\theta$ and $\pi-\theta$) and the two cosine corrections cancel.
+Lemma~\ref{path} bounds the score by $N\cos\theta+\omega(\lambda(A+B)-AB)$.
+Since $A,B$ commute, the joint projections $P_\pm=(I\pm A)(I\pm B)/4$ give
+\[
+ I-\lambda(A+B)+AB=2(1-\lambda)P_++2(1+\lambda)P_-\succeq0 .
+\]
+
+For attainment use identities on the diagonals and extend
+\cite[Eq.~(S5) and Proposition S11(c), p.~11]{h}. Put
+\[
+ D(t)=\begin{pmatrix}\cos t&\sin t\\ \sin t&-\cos t\end{pmatrix},
+ \qquad
+ T_j=\begin{cases}
+ D(j\theta)\otimes I & j\text{ even},\\
+ I\otimes D(j\theta) & j\text{ odd}.
+ \end{cases}
+\]
+Use $T_0,\ldots,T_m$ around the first polygon from $o$ and
+$T_m,\ldots,T_N$ around the second. Successive operators act on
+different qubits. Since $m$ is odd and $T_N=-T_0$, all four endpoints
+commute and $AB=-I$. In the state $\Phi=(|00\rangle+|11\rangle)/\sqrt2$,
+expansion gives
+$\langle\Phi,D(t)\otimes D(r)\,\Phi\rangle
+=\tfrac12\operatorname{tr}(D(t)^{\mathsf T}D(r))=\cos(t-r)$.
+Each peripheral term therefore gives $\cos\theta$.
+\end{proof}
+
+\begin{proposition}
+For two triangles sharing just one vertex, every signing of product $-1$
+has maximum signed context sum three
+\cite[Lemma S24 and Theorem S25(i), pp.~15--16]{h}.
+\end{proposition}
+\begin{proof}
+Put the minus sign at the common vertex. The two peripheral products
+$R,T$ on either triangle commute and $RT=A$ is its central contribution.
+Thus $R+T\le I+A$ since $(I-R)(I-T)\succeq0$. Adding the other triangle
+gives at most $2I+A+B-AB\le3I$ by the same inequality.
+Identity operators attain three.
+\end{proof}
+
+\section{The fan and the moment bounds}
+
+For the full fan write $a_i$ for the spoke $0i$ ($1\le i\le4$)
+and $b_i$ for the rim edge from $i$ to $i+1$ ($1\le i\le3$).
+Set missing diagonals to $I$. Define
+\[
+ (X_0,X_1,X_2,X_3,X_4)=(a_1a_2,\ a_2b_1,\ b_2,\ a_3b_3,\ a_3a_4).
+\]
+These are involutions. Consecutive terms commute cyclically since
+the spokes commute, $b_i$ commutes with both adjacent spokes, and
+consecutive rim edges commute. Cancellation gives $S_i=X_{i-1}X_i$
+with indices modulo five. Conversely, setting $a_2=a_3=I$ realizes
+any pentagon in the fan. This proves Theorem~\ref{fan} by the pentagon
+bound of Ara\'ujo et al.\ \cite[Theorem 3, Eq.~(7), pp.~3--4]{a}.
+We give the details below to establish the precise moment level as well.
+
+At level $d$ use the real positive semidefinite matrix of
+\cite[\S S9, p.~22]{h} on words of length at most $d$ in the edge
+involutions. The entry at $g,h$ depends only on $g^{-1}h$ up to inversion
+and the incidence and involution relations, with identity moment one.
+Write $L$ for these moments extended linearly, so that the Gram vectors
+$[g]$ satisfy $([g],[h])=L(g^{-1}h)$. Actual states give feasible matrices
+by taking real parts. Edge sign changes multiply each word vector by
+its product of signs.
+
+\begin{corollary}\label{mom}
+For two unchorded even cycles of lengths at least four sharing just
+one vertex, the level-two moment bound equals the quantum maximum.
+For a pentagon with one or both diagonals from a single vertex, the
+level-three bound equals the quantum maximum. Both assertions hold
+for every signing of product $-1$.
+\end{corollary}
+\begin{proof}
+On an unchorded polygon take the Gram vectors of its successive edges
+$U_0,\ldots,U_k$ from $o$. Their adjacent inner products are the
+peripheral moments and the endpoint inner product is $L(U_0U_k)$.
+Thus Lemma~\ref{path} applies as before. Write $V_0,\ldots,V_n$ for
+the second polygon and take $k=m$ on the first. The central projections
+are squares of degree-two polynomials. Indeed,
+\[
+ P_\pm=Q_\pm^*Q_\pm,\qquad
+ Q_\pm=(U_0\pm U_m)(V_0\pm V_n)/4 .
+\]
+Here $(U_0\pm U_m)^2=2(I\pm A)$ and similarly for $B$.
+Hence $L(P_\pm)=\|[Q_\pm]\|^2\ge0$, as required.
+
+For the fan use all negative signs. For each $\sigma=\pm1$ put
+\[
+ E_i^\sigma=(I+\sigma X_{i-1})(I-\sigma X_i)/4.
+\]
+These are projections, and $E_i^\sigma E_{i+1}^\sigma=0$ by the
+opposite factors in $X_i$. For fixed $\sigma$ we need a unit vector
+$u$ and five vectors $v_i$ with
+\[
+ (u,v_i)=\|v_i\|^2=L(E_i^\sigma),\qquad (v_i,v_{i+1})=0 .
+\]
+For $1\le i\le4$ take $u=[I]$, $v_i=[E_i^\sigma]$. The products
+$S_i$ have length at most three. In the full fan $S_0$ has length four,
+so construct a second list for $i=4,0,1$ using $[a_2]$ and
+$[a_2 E_i^\sigma]$. All terms now have length at most three since
+$a_2S_0=a_1a_3a_4$ and $S_4,S_1$ have length two.
+Left multiplication cancels in every inner product in this list.
+Thus both lists have identical Gram matrices on $u,v_4,v_1$.
+Identify their common spans by the resulting isometry and take
+orthogonal complements in separate summands. This gives all required
+vectors, including the two orthogonalities involving $v_0$.
+
+Let $G$ be the Gram matrix of the five $v_i$, $C$ the adjacency
+matrix of the pentagon and $J$ the all-ones matrix. Then
+$M=\sqrt5 I+(5-\sqrt5)C/2-J$ is positive semidefinite.
+Indeed the Fourier modes have $C$-eigenvalues $2\cos(2\pi j/5)$,
+$0\le j<5$, and $J$ acts by five on the constant mode and zero
+elsewhere. Thus $M$ vanishes on the constant mode and on modes
+$2,3$, and is positive on the rest. With $t=\sum_i\|v_i\|^2$,
+\[
+ t^2=(u,\textstyle\sum_i v_i)^2\le\|\textstyle\sum_i v_i\|^2
+ \le\sqrt5\,t ,
+\]
+where the last inequality uses $\operatorname{tr}(MG)\ge0$ and
+$\operatorname{tr}(CG)=0$. Thus $t\le\sqrt5$ is the Lov\'asz bound
+$\vartheta(C_5)=\sqrt5$ \cite{lov}. Ara\'ujo et al.\
+\cite[Eq.~(9), p.~4, and Appendix C, p.~6]{a} use two such pentagons
+to bound the prism. Summing over both signs
+and using $2(E_i^++E_i^-)=I-S_i$ gives the bound $4\sqrt5-5$.
+
+For equality use the pentagon construction of \cite[p.~2]{csw}
+and \cite[p.~4]{a}. Take $p=1/\sqrt5$ and the unit vectors
+\[
+w_j=(\sqrt p,\sqrt{1-p}\cos(4\pi j/5),\sqrt{1-p}\sin(4\pi j/5)).
+\]
+Consecutive vectors are orthogonal since
+$p+(1-p)\cos(4\pi/5)=0$. Put $X_j=2w_jw_j^{\mathsf T}-I$.
+In the first coordinate state each adjacent product has expectation
+$1-4p$. This realizes equality in the fan as claimed.
+\end{proof}
+
+\paragraph{Verification.}
+The Lean theorem
+\href{https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean}{\texttt{HossainTwoSquares.result}}
+gives the attained maximum over Hilbert spaces, states and odd signings
+for the two squares. The fixed-sign constructions, polygon and fan
+extensions and moment bounds have written proofs here. The accompanying
+finite check verifies the square matrices and signs and the fan word identities.
+
+\begin{thebibliography}{9}
+\bibitem{h} Tahmeed Hossain, \emph{Outerplanarity decides all-versus-nothing
+proofs of contextuality} (2026). \href{https://arxiv.org/pdf/2612.00315v1}{arXiv:2612.00315v1}.
+\bibitem{w} Stephanie Wehner, \emph{Tsirelson bounds for generalized
+Clauser--Horne--Shimony--Holt inequalities} (2006).
+\href{https://arxiv.org/pdf/quant-ph/0510076v2}{arXiv:quant-ph/0510076v2}.
+\bibitem{e} Lluis Eriksson (2026), \emph{Exact Effective-Resistance Criteria for
+Quantum--Classical Collapse, Weighted Chained-Bell Phase Transitions, and
+Signed-Laplacian Duality in Nonlocal XOR Games}.
+\href{https://doi.org/10.5281/zenodo.25305979}{doi:10.5281/zenodo.25305979}.
+\bibitem{l} Thinh P. Le, Chiara Meroni, Bernd Sturmfels, Reinhard F. Werner
+and Timo Ziegler, \emph{Quantum Correlations in the Minimal Scenario},
+Quantum \textbf{7}, 947 (2023).
+\href{https://arxiv.org/pdf/2111.06270v3}{arXiv:2111.06270v3}.
+\bibitem{a} Mateus Ara\'ujo, Marco T\'ulio Quintino, Costantino Budroni,
+Marcelo Terra Cunha and Ad\'an Cabello, \emph{All noncontextuality inequalities
+for the $n$-cycle scenario} (2013).
+\href{https://arxiv.org/pdf/1206.3212v3}{arXiv:1206.3212v3}.
+\bibitem{bc} S.~L. Braunstein and C.~M. Caves, \emph{Wringing out better Bell
+inequalities}, Ann. Phys. \textbf{202} (1990), 22--56.
+\href{https://doi.org/10.1016/0003-4916(90)90339-P}{doi:10.1016/0003-4916(90)90339-P}.
+\bibitem{ts} B.~S. Tsirelson, \emph{Quantum analogues of the Bell inequalities.
+The case of two spatially separated domains}, J. Soviet Math. \textbf{36}
+(1987), 557--570. \href{https://doi.org/10.1007/BF01663472}{doi:10.1007/BF01663472}.
+\bibitem{lov} L. Lov\'asz, \emph{On the Shannon capacity of a graph},
+IEEE Trans. Inform. Theory \textbf{25} (1979), 1--7.
+\href{https://doi.org/10.1109/TIT.1979.1055985}{doi:10.1109/TIT.1979.1055985}.
+\bibitem{csw} A. Cabello, S. Severini and A. Winter,
+\emph{(Non-)Contextuality of Physical Theories as an Axiom} (2010).
+\href{https://arxiv.org/pdf/1010.2163v1}{arXiv:1010.2163v1}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

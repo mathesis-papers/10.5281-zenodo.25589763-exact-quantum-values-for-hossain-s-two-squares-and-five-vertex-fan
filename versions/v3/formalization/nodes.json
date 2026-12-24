@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hossain-2026-two-squares-quantum-value:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "4bef8cb43487602be217e4f94a047b668e3ca117",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean"
+      },
+      "lineage": "collected:hossain-2026-two-squares-quantum-value:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hossain-2026-two-squares-quantum-value",
+      "scope": "in_scope",
+      "statement": "Join polygons of even orders $m+1,n+1\\ge4$ at exactly one vertex $o$.\nAllow any set of noncrossing diagonals in each polygon. For $N=m+n$,\nthe maximum signed context sum for every signing of product $-1$ is\n\\[\n  1+N\\cos(\\pi/N).\n\\]\nTwo qubits suffice. Two squares meeting at one vertex have value $1+3\\sqrt3$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact quantum values for Hossain's two squares and five-vertex fan",
+      "toolchain": null,
+      "version": 3,
+      "work": "hossain-2026-two-squares-quantum-value"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hossain-2026-two-squares-quantum-value:3:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "4bef8cb43487602be217e4f94a047b668e3ca117",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean"
+      },
+      "lineage": "collected:hossain-2026-two-squares-quantum-value:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hossain-2026-two-squares-quantum-value",
+      "scope": "in_scope",
+      "statement": "For a pentagon with either or both diagonals from one vertex, the maximum\nsigned context sum for each signing of product $-1$ is $4\\sqrt5-5$.\nA three-dimensional realization suffices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact quantum values for Hossain's two squares and five-vertex fan",
+      "toolchain": null,
+      "version": 3,
+      "work": "hossain-2026-two-squares-quantum-value"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:hossain-2026-two-squares-quantum-value:3:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "4bef8cb43487602be217e4f94a047b668e3ca117",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean"
+      },
+      "lineage": "collected:hossain-2026-two-squares-quantum-value:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hossain-2026-two-squares-quantum-value",
+      "scope": "in_scope",
+      "statement": "Let $k\\ge2$, $0<\\theta<\\pi/k$, $c=\\cos\\theta$ and\n$\\lambda_k=\\sin\\theta/\\sin(k\\theta)$. For real unit vectors $x_0,\\ldots,x_k$,\n\\[\n \\sum_{j=1}^k (x_{j-1},x_j)\n \\le kc+\\lambda_k\\big((x_0,x_k)-\\cos(k\\theta)\\big).\n\\]\nEquality holds precisely when each $x_j$ equals\n$h_j=(\\sin((k-j)\\theta)x_0+\\sin(j\\theta)x_k)/\\sin(k\\theta)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact quantum values for Hossain's two squares and five-vertex fan",
+      "toolchain": null,
+      "version": 3,
+      "work": "hossain-2026-two-squares-quantum-value"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:hossain-2026-two-squares-quantum-value:3:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "4bef8cb43487602be217e4f94a047b668e3ca117",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean"
+      },
+      "lineage": "collected:hossain-2026-two-squares-quantum-value:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hossain-2026-two-squares-quantum-value",
+      "scope": "in_scope",
+      "statement": "For two triangles sharing just one vertex, every signing of product $-1$\nhas maximum signed context sum three\n\\cite[Lemma S24 and Theorem S25(i), pp.~15--16]{h}.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact quantum values for Hossain's two squares and five-vertex fan",
+      "toolchain": null,
+      "version": 3,
+      "work": "hossain-2026-two-squares-quantum-value"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:hossain-2026-two-squares-quantum-value:3:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "4bef8cb43487602be217e4f94a047b668e3ca117",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4bef8cb43487602be217e4f94a047b668e3ca117/D5/S3/QuantumContext/HossainTwoSquares.lean"
+      },
+      "lineage": "collected:hossain-2026-two-squares-quantum-value:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hossain-2026-two-squares-quantum-value",
+      "scope": "in_scope",
+      "statement": "For two unchorded even cycles of lengths at least four sharing just\none vertex, the level-two moment bound equals the quantum maximum.\nFor a pentagon with one or both diagonals from a single vertex, the\nlevel-three bound equals the quantum maximum. Both assertions hold\nfor every signing of product $-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Exact quantum values for Hossain's two squares and five-vertex fan",
+      "toolchain": null,
+      "version": 3,
+      "work": "hossain-2026-two-squares-quantum-value"
+    }
+  ]
+}
